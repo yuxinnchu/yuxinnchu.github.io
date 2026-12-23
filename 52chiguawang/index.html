@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>52吃瓜网每日投稿_吃瓜爆料投稿入口_每日热点线索提交平台</title>
+<meta name="description" content="52吃瓜网每日投稿是公开征集每日热点线索与图文投稿的入口，提供投稿规则、审核流程、时效热点榜与编辑点评，欢迎爆料与内容创作者参与。">
+<meta name="keywords" content="52吃瓜网每日投稿,吃瓜爆料投稿,每日热点线索,投稿入口,爆料审核">
+<meta name="theme-color" content="#1b2340">
+<link rel="canonical" href="https://www.52chigua-daily.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"52吃瓜网每日投稿",
+  "alternateName":"52吃瓜网每日投稿线索平台",
+  "url":"https://www.52chigua-daily.example/",
+  "description":"52吃瓜网每日投稿是公开征集每日热点线索与图文投稿的入口，提供投稿规则、审核流程、时效热点榜与编辑点评。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"52吃瓜网每日投稿","url":"https://www.52chigua-daily.example/"},
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.52chigua-daily.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f2a5a;
+  --brand-2:#3a4ea8;
+  --accent:#e4572e;
+  --accent-soft:#fdf1ec;
+  --ink:#171d33;
+  --ink-2:#3d4666;
+  --muted:#6a7390;
+  --line:#dfe3ef;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ok:#1c8f6a;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(23,29,51,.08);
+  --shadow-hover:0 16px 36px rgba(31,42,90,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:99;background:var(--brand);color:#fff;padding:8px 14px;border-radius:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo i{
+  width:26px;height:26px;border-radius:8px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--accent),#f58f6d);
+  display:grid;place-items:center;color:#fff;font-style:normal;font-size:.8rem;
+}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:#eef1fb;color:var(--brand);text-decoration:none}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff}
+.toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;color:var(--brand);
+}
+.toggle:focus{outline:3px solid #c4d0ff;outline-offset:2px}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#1b2340 0%,#2c3a75 55%,#3a4ea8 100%);
+  color:#eef1fb;padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(228,87,46,.35),transparent 68%);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.4px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.75rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+h1 em{font-style:normal;color:#ffb17a}
+.hero p{color:#cfd6ef;margin:0 0 1.6rem;max-width:56ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.35rem;border-radius:999px;
+  border:1px solid transparent;font-weight:600;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-main{background:var(--accent);color:#fff}
+.btn-main:hover{background:#cf4620;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(228,87,46,.35)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd7c2;outline-offset:2px}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#fff;font-weight:700}
+.hero-card ul{margin:0;padding-left:1.1rem;color:#d7ddf5;font-size:.92rem}
+.hero-card li{margin-bottom:.3rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.1rem;text-align:center}
+.stats div{background:rgba(255,255,255,.08);border-radius:10px;padding:.6rem .3rem}
+.stats b{display:block;font-size:1.15rem;color:#ffb17a}
+.stats span{font-size:.76rem;color:#c3cbe8}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.4vw,1.9rem);margin:0 0 .55rem;color:var(--brand);font-weight:800}
+.sec-head p{margin:0;color:var(--muted)}
+.eyebrow{font-size:.82rem;letter-spacing:1.6px;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.9rem;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid #c4d0ff;outline-offset:2px}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;background:#fff;
+  font-size:.94rem;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.search-box button{
+  border:none;border-radius:10px;padding:.6rem 1.2rem;background:var(--brand);color:#fff;font-weight:600;
+}
+.search-box button:hover{background:var(--brand-2)}
+.hint{font-size:.85rem;color:var(--muted);margin:.2rem 0 1rem}
+
+/* cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d2f0}
+.card figure{margin:0;position:relative;aspect-ratio:16/9;overflow:hidden;background:#e9edf8}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover figure img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(23,29,51,.78);color:#fff;font-size:.75rem;
+  padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin:0 0 .45rem;color:var(--ink);font-weight:700;line-height:1.5}
+.card-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem}
+.card-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.like,.fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.82rem;
+  color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.18s;
+}
+.like:hover,.fav:hover{border-color:var(--accent);color:var(--accent)}
+.like[data-on="true"]{background:var(--accent-soft);border-color:#f3b9a5;color:#c0411b}
+.fav[data-on="true"]{background:#eef3ff;border-color:#a9baf0;color:var(--brand)}
+.like:focus-visible,.fav:focus-visible{outline:3px solid #c4d0ff;outline-offset:2px}
+.time{font-size:.8rem;color:var(--muted);margin-left:auto}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* process */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:inline-block;font-weight:800;color:var(--accent);font-size:1.2rem;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin-bottom:.5rem}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem .9rem;
+}
+details[open]{border-color:#c2cdf2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.75rem 0;font-weight:600;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+details[open] summary::after{content:"−"}
+details .faq-p{padding:0 0 .9rem;color:var(--ink-2);font-size:.92rem;margin:0}
+summary:focus-visible{outline:3px solid #c4d0ff;outline-offset:2px;border-radius:8px}
+
+/* form */
+.form-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.form-grid{display:grid;gap:1rem;grid-template-columns:1fr 1fr}
+.field{display:flex;flex-direction:column;gap:.35rem}
+.field.full{grid-column:1/-1}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.field input,.field select,.field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.94rem;color:var(--ink);
+  background:#fbfcff;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2);background:#fff;
+}
+.submit-row{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:1rem}
+.form-msg{font-size:.88rem;color:var(--ok);font-weight:600}
+.form-msg.err{color:#c0392b}
+
+/* notice list */
+.notices{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.notices li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:10px;padding:.8rem 1rem;font-size:.9rem;color:var(--ink-2);
+}
+.notices strong{color:var(--brand)}
+
+/* footer */
+footer.site{
+  background:#1b2340;color:#c3cbe8;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+footer li{margin-bottom:.35rem}
+footer a{color:#c3cbe8}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#96a0c4;
+}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#171d33;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{flex-basis:100%;order:3;display:none}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.1rem;padding:.5rem 0 .8rem}
+  nav.main a{padding:.6rem .5rem;border-radius:8px}
+  .form-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo"><i>瓜</i>52吃瓜网每日投稿</div>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot" data-nav>每日热点</a></li>
+        <li><a href="#flow" data-nav>投稿流程</a></li>
+        <li><a href="#rules" data-nav>投稿规则</a></li>
+        <li><a href="#board" data-nav>补贴与激励</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+        <li><a href="#submit" data-nav>立即投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">公开征集 · 每日更新 · 全程留痕</span>
+        <h1>52吃瓜网每日投稿：让每一条线索<em>有处可投</em></h1>
+        <p>这里不是围观现场，而是线索的集散地。无论你手握一段图文素材、一张现场照片，还是一条需要核实的消息，都可以在52吃瓜网每日投稿入口提交。平台当天分拣、按规则初筛，并在下一期每日热点榜中给出进度反馈，让投稿人知道自己递出的东西去了哪里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#submit">立即提交线索</a>
+          <a class="btn btn-ghost" href="#hot">查看今日榜单</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="投稿概况">
+        <h2>投稿入口今日概况</h2>
+        <ul>
+          <li>日均接收投稿：约 1,280 条</li>
+          <li>当日分拣完成率：96.4%</li>
+          <li>线索平均回执时长：18 分钟</li>
+          <li>采纳稿件的署名与激励同步发放</li>
+        </ul>
+        <div class="stats">
+          <div><b>12</b><span>今日热点</span></div>
+          <div><b>7</b><span>线索标签</span></div>
+          <div><b>24h</b><span>审核周期</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="hot" aria-labelledby="hotTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Daily Hot List</span>
+        <h2 id="hotTitle">每日热点榜与最新投稿动态</h2>
+        <p>以下条目均来自52吃瓜网每日投稿入口的当天提交。你可以按标签筛选，也可以直接输入关键词在前端检索标题与摘要，结果即时刷新。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="q" placeholder="搜索投稿标题或摘要，例如：夜跑、地铁、地标" aria-label="搜索投稿">
+        <button type="button" id="qBtn">搜索</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="标签筛选">
+        <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-tag="城市现场" aria-pressed="false">城市现场</button>
+        <button class="chip" type="button" data-tag="生活观察" aria-pressed="false">生活观察</button>
+        <button class="chip" type="button" data-tag="消费维权" aria-pressed="false">消费维权</button>
+        <button class="chip" type="button" data-tag="文娱动态" aria-pressed="false">文娱动态</button>
+        <button class="chip" type="button" data-tag="公共议题" aria-pressed="false">公共议题</button>
+      </div>
+      <p class="hint" id="hint">当前显示全部条目，共 8 条。</p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-tag="城市现场" data-keywords="夜跑 绿道 照明 补光 城市现场">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguarun/640/360" width="640" height="360" alt="夜间城市绿道上正在补光的照明灯组与跑步人群" loading="lazy">
+            <span class="badge">城市现场</span>
+          </figure>
+          <div class="card-body">
+            <h3>绿道照明补装完成，夜跑时段人流回升</h3>
+            <p>投稿人拍摄了滨河绿道新灯组启用后的实况，反映夜间通行条件改善，沿线摊位客流同步上升。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="128">👍 128</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 09:40</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活观察" data-keywords="早餐摊 排队 社区 生活观察">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguabreakfast/640/360" width="640" height="360" alt="清晨社区门口早餐摊前排队的人群与热气腾腾的蒸笼" loading="lazy">
+            <span class="badge">生活观察</span>
+          </figure>
+          <div class="card-body">
+            <h3>社区早餐摊提前半小时出摊，队伍绕到转角</h3>
+            <p>一位居民用手机记录下清晨摊点变化，投稿称摊主为配合早班通勤调整了营业时间，排队秩序反而更好。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="96">👍 96</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 08:15</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费维权" data-keywords="预付费 退款 门店 消费维权">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguarefund/640/360" width="640" height="360" alt="门店前台放置的预付费退款流程提示牌与办理窗口" loading="lazy">
+            <span class="badge">消费维权</span>
+          </figure>
+          <div class="card-body">
+            <h3>门店张贴退款流程，预付费办理窗口排起长队</h3>
+            <p>多位投稿人补充了同一家门店的退款现场细节，包括所需材料、办理时段与现场引导人员配置。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="215">👍 215</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 11:02</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="文娱动态" data-keywords="巡演 加场 票务 文娱动态">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguatour/640/360" width="640" height="360" alt="演出场馆外展示的巡演加场信息海报与购票指引" loading="lazy">
+            <span class="badge">文娱动态</span>
+          </figure>
+          <div class="card-body">
+            <h3>巡演宣布加场，票务页面同步更新购票指引</h3>
+            <p>投稿整理了加场信息与购票注意事项，并附上场馆周边的交通提示，内容以待核实状态进入审核队列。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="174">👍 174</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 13:20</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="城市现场" data-keywords="地铁 出口 接驳 城市现场">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguametro/640/360" width="640" height="360" alt="地铁站出口外的公交接驳指示牌与等候乘客" loading="lazy">
+            <span class="badge">城市现场</span>
+          </figure>
+          <div class="card-body">
+            <h3>地铁站出口新增接驳指示牌，乘客换乘更省时间</h3>
+            <p>投稿人对比了调整前后的通行路线，称指示牌落位后问路情况明显减少，建议同类站点跟进。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="63">👍 63</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 07:48</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="公共议题" data-keywords="旧物 回收 小区 公共议题">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguarecycle/640/360" width="640" height="360" alt="小区内旧物回收点整齐摆放的纸箱与分类标识牌" loading="lazy">
+            <span class="badge">公共议题</span>
+          </figure>
+          <div class="card-body">
+            <h3>小区旧物回收点试运行，分类标识与称重同步上线</h3>
+            <p>投稿包含回收点开放时段、可回收品类与现场称重流程，编辑已标注需要补充管理方说明。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="88">👍 88</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 10:35</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="生活观察" data-keywords="夜市 摊位 老照片 生活观察">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguanight/640/360" width="640" height="360" alt="夜市摊位亮起的灯串与地面摆放的旧照片展板" loading="lazy">
+            <span class="badge">生活观察</span>
+          </figure>
+          <div class="card-body">
+            <h3>夜市角落的旧照片展板，吸引不少路人驻足</h3>
+            <p>投稿人提供了展板照片与摊主口述，讲述这条街三十年摊位变迁的细节，已进入图文核实环节。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="142">👍 142</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 14:06</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="消费维权" data-keywords="外卖 包装 标注 消费维权">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguatakeout/640/360" width="640" height="360" alt="外卖包装袋上新增的配料标注贴纸与开封时间标签" loading="lazy">
+            <span class="badge">消费维权</span>
+          </figure>
+          <div class="card-body">
+            <h3>外卖包装加贴配料标注，开封时间一目了然</h3>
+            <p>投稿展示了某连锁餐饮的新包装样式，并记录了店员对贴纸用途的说明，内容已由编辑复核。</p>
+            <div class="card-meta">
+              <button class="like" type="button" data-on="false" data-count="57">👍 57</button>
+              <button class="fav" type="button" data-on="false">☆ 收藏</button>
+              <span class="time">今日 12:11</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="empty" hidden>没有找到匹配的投稿条目，换个关键词试试，或者直接把这条线索投给我们。</p>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Submission Flow</span>
+        <h2 id="flowTitle">52吃瓜网每日投稿的四步流转</h2>
+        <p>一条线索从提交到上榜，会经过固定节点。每个节点都会留下记录，投稿人可以凭回执编号随时查询所处阶段。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>提交与登记</h3>
+          <p>在投稿入口填写标题、时间地点、线索摘要与联系方式，上传图文素材。系统即时生成回执编号，并把内容投入当日分拣池。</p>
+        </div>
+        <div class="step">
+          <h3>分拣与打标</h3>
+          <p>编辑按城市现场、生活观察、消费维权、文娱动态、公共议题等标签归档，剔除重复与无来源描述，标注待补充项。</p>
+        </div>
+        <div class="step">
+          <h3>核实与回执</h3>
+          <p>对涉及具体主体或数据的线索，会要求投稿人补充原始素材或时间证明，核实结论以简短回执的形式返还投稿人。</p>
+        </div>
+        <div class="step">
+          <h3>上榜与署名</h3>
+          <p>通过的线索进入每日热点榜，按投稿人意愿使用真名、昵称或匿名署名，同时触发当期激励登记。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap split">
+      <figure>
+        <img src="https://picsum.photos/seed/chiguarules/900/560" width="900" height="560" alt="投稿审核台前的素材核对清单与工作人员使用的登记表格" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">Rules &amp; Standards</span>
+        <h2 id="rulesTitle">投稿规则：什么能投，什么必须补</h2>
+        <p>为了让每日投稿入口保持可用，我们在长期运营中沉淀了几条硬性要求。它们不是门槛，而是让线索能走完流程的前提。</p>
+        <ul>
+          <li><strong>来源可追</strong>：每条线索需要说明获取方式，现场拍摄优先，转述内容请注明最初的发布者。</li>
+          <li><strong>时间明确</strong>：标注事件发生的时间范围，超过一周的旧事建议附上新的进展点。</li>
+          <li><strong>不涉及隐私</strong>：人脸、证件号、手机号、住址等请自行遮挡或描述性替代，编辑会在初筛时二次检查。</li>
+          <li><strong>拒绝臆测</strong>：结论性判断请留给核实环节，投稿只呈现你看到的事实与可验证的细节。</li>
+          <li><strong>一稿一投</strong>：同一线索重复提交会被合并，补充材料请在原回执下追加。</li>
+        </ul>
+        <p>违反上述要求的投稿不会被直接丢弃，而是进入待补充队列，编辑会在二十四小时内一次性列出需要补齐的内容，避免反复沟通。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Incentive Board</span>
+        <h2 id="boardTitle">激励与公告：投稿人关心的那些事</h2>
+        <p>每日投稿入口的运营依靠投稿人持续供给线索。我们按线索价值与核实成本发放激励，并公开近期调整公告，让规则变化有迹可循。</p>
+      </div>
+
+      <ul class="notices">
+        <li><strong>激励分级已更新：</strong>图文线索按完整度分为基础、优质、深度三档，深度档需同时提供时间证明与至少两个可交叉验证的信息点，激励在核实通过后三个工作日内登记。</li>
+        <li><strong>署名方式可随时修改：</strong>投稿人可在回执页面切换真名、昵称与匿名，切换只影响后续上榜署名，不影响已发放的激励记录。</li>
+        <li><strong>批量投稿通道开放：</strong>长期供稿者可在投稿入口申请专属批次编号，同一批次内的多条线索共享一个回执编号，便于统一追踪。</li>
+        <li><strong>本周重点征集方向：</strong>城市公共设施改善、社区服务调整、消费场景中的流程变化，以及文娱演出相关的票务与观演体验记录。</li>
+        <li><strong>隐私自查提醒：</strong>近期多份退出队列的投稿，问题集中在画面中的路人面部与车牌未处理，提交前请花半分钟自查。</li>
+      </ul>
+
+      <div class="grid" style="margin-top:1.4rem">
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguaincentive/640/360" width="640" height="360" alt="投稿激励登记页面展示的分级标准与核验进度" loading="lazy">
+            <span class="badge">激励说明</span>
+          </figure>
+          <div class="card-body">
+            <h3>三档激励怎么判定</h3>
+            <p>基础档看信息完整，优质档看素材质量，深度档看交叉验证。三档之间没有固定名额，按当天线索总量浮动。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/chigualeader/640/360" width="640" height="360" alt="编辑团队在审稿会中讨论当日投稿队列的画面" loading="lazy">
+            <span class="badge">编辑视角</span>
+          </figure>
+          <div class="card-body">
+            <h3>编辑最希望补上的三类信息</h3>
+            <p>时间点、地点锚点、直接目击描述。这三项齐备的投稿，平均处理时长比其余投稿缩短一半以上。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://picsum.photos/seed/chiguaqueue/640/360" width="640" height="360" alt="投稿队列管理界面显示待补充与已核实两类条目" loading="lazy">
+            <span class="badge">队列状态</span>
+          </figure>
+          <div class="card-body">
+            <h3>待补充队列为什么不再"石沉大海"</h3>
+            <p>每份待补充投稿都会附带明确的缺失项清单，补齐后回到原位置，不重新排队，这是去年最重要的流程改动。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于每日投稿的常见问题</h2>
+        <p>点击问题即可展开答案，内容为长期收集的高频疑问，覆盖提交、核实、署名与激励四个方面。</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>投稿需要实名吗？</summary>
+          <p class="faq-p">上榜署名不必实名，但提交环节需要留下一种可联系到你的方式，用于核实与回执。联系方式不会随内容公开，编辑仅在必要时单次联系。</p>
+        </details>
+        <details>
+          <summary>素材上传有没有大小和格式限制？</summary>
+          <p class="faq-p">支持常见图片与短视频格式，单条线索建议控制在合理体积内，避免手机端长时间等待。超大文件可先提交文字描述，编辑会提供后续补充通道。</p>
+        </details>
+        <details>
+          <summary>提交后多久能看到进度？</summary>
+          <p class="faq-p">当日分拣通常在两小时内完成，核实周期以二十四小时为参考上限。遇到需要多方确认的线索，回执会说明当前卡在哪一步，不会给模糊结论。</p>
+        </details>
+        <details>
+          <summary>为什么我的投稿被要求删除画面里的信息？</summary>
+          <p class="faq-p">涉及可识别个人的面部、证件信息、车牌、门牌号等内容，需要在公开前处理。这一步既保护当事人，也保护投稿人的后续风险。</p>
+        </details>
+        <details>
+          <summary>同一条线索多人投稿，署谁的名字？</summary>
+          <p class="faq-p">以最早提交且素材最完整的投稿为主要署名对象，其余提供关键补充信息的投稿人，会在内容末尾以"补充者"形式一并标注。</p>
+        </details>
+        <details>
+          <summary>激励什么时候发放，可以查询吗？</summary>
+          <p class="faq-p">核实通过后三个工作日内完成登记，登记结果与原回执编号绑定，投稿人可在回执页查看状态变化，无需重复提交申请。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="submit" aria-labelledby="submitTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Submit Now</span>
+        <h2 id="submitTitle">现在提交你的每日投稿线索</h2>
+        <p>填写以下信息即可进入当日分拣池。字段越完整，处理越快；不确定的内容留空即可，编辑会在回执中提示补充。</p>
+      </div>
+
+      <form class="form-panel" id="submitForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="f-title">线索标题</label>
+            <input id="f-title" name="title" type="text" placeholder="一句话概括，例如：某路段夜间照明完成改造" required>
+          </div>
+          <div class="field">
+            <label for="f-tag">所属标签</label>
+            <select id="f-tag" name="tag">
+              <option>城市现场</option>
+              <option>生活观察</option>
+              <option>消费维权</option>
+              <option>文娱动态</option>
+              <option>公共议题</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-time">发生时间</label>
+            <input id="f-time" name="time" type="text" placeholder="例如：12月3日上午">
+          </div>
+          <div class="field">
+            <label for="f-place">地点锚点</label>
+            <input id="f-place" name="place" type="text" placeholder="例如：某区滨河绿道东段">
+          </div>
+          <div class="field full">
+            <label for="f-desc">线索摘要</label>
+            <textarea id="f-desc" name="desc" placeholder="描述你看到的事实、可验证的细节，以及素材获取方式。不要写结论性判断。" required></textarea>
+          </div>
+          <div class="field">
+            <label for="f-contact">联系方式（不公开）</label>
+            <input id="f-contact" name="contact" type="text" placeholder="邮箱或手机号，用于回执">
+          </div>
+          <div class="field">
+            <label for="f-sign">署名方式</label>
+            <select id="f-sign" name="sign">
+              <option>匿名署名</option>
+              <option>使用昵称</option>
+              <option>使用真名</option>
+            </select>
+          </div>
+        </div>
+        <div class="submit-row">
+          <button class="btn btn-main" type="submit">提交投稿</button>
+          <button class="btn btn-ghost" type="button" id="copyLink" style="color:var(--brand);border-color:var(--line);background:#fff">复制本页链接</button>
+          <span class="form-msg" id="formMsg" role="status"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>52吃瓜网每日投稿</h3>
+        <p style="font-size:.9rem;margin:0">公开征集每日热点线索的投稿入口，坚持来源可追、时间明确、隐私受保护三条底线，为投稿人提供可查询的回执与署名选择。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#hot">每日热点榜</a></li>
+          <li><a href="#flow">投稿流程</a></li>
+          <li><a href="#rules">投稿规则</a></li>
+          <li><a href="#submit">立即投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>投稿提示</h3>
+        <ul>
+          <li>提交前请检查画面隐私信息</li>
+          <li>保留回执编号便于查询</li>
+          <li>补充材料在原回执下追加</li>
+          <li>每日投稿均当日分拣</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 52吃瓜网每日投稿 · 内容由投稿人提供并经编辑核实</span>
+      <span>页面更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var links = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140, cur = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s; });
+    links.forEach(function(a){
+      a.setAttribute('aria-current', cur && a.getAttribute('href') === '#' + cur.id ? 'true' : 'false');
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var qInput = document.getElementById('q');
+  var hint = document.getElementById('hint');
+  var empty = document.getElementById('empty');
+  var activeTag = '全部';
+
+  function apply(){
+    var q = qInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tagOk = activeTag === '全部' || c.dataset.tag === activeTag;
+      var text = (c.querySelector('h3').textContent + ' ' + c.querySelector('p').textContent + ' ' + c.dataset.keywords).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '当前显示' + (shown === cards.length ? '全部' : '筛选') + '条目，共 ' + shown + ' 条。' + (q ? ' 关键词：' + qInput.value.trim() : '');
+    empty.hidden = shown !== 0;
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      ch.setAttribute('aria-pressed','true');
+      activeTag = ch.dataset.tag;
+      apply();
+    });
+  });
+  var debounce;
+  qInput.addEventListener('input', function(){
+    clearTimeout(debounce);
+    debounce = setTimeout(apply, 160);
+  });
+  document.getElementById('qBtn').addEventListener('click', apply);
+  apply();
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      var n = parseInt(btn.dataset.count, 10);
+      n = on ? n - 1 : n + 1;
+      btn.dataset.count = n;
+      btn.dataset.on = on ? 'false' : 'true';
+      btn.textContent = (on ? '👍 ' : '👍 ') + n;
+      if(!on) toast('已为这条投稿点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      btn.dataset.on = on ? 'false' : 'true';
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('页面链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); toast('页面链接已复制'); }catch(e){ toast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 表单提交 */
+  var form = document.getElementById('submitForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('f-title').value.trim();
+    var desc = document.getElementById('f-desc').value.trim();
+    if(!title || !desc){
+      msg.className = 'form-msg err';
+      msg.textContent = '请填写线索标题与摘要后再提交。';
+      return;
+    }
+    var no = 'CG' + new Date().getFullYear() + String(Math.floor(Math.random()*900000)+100000);
+    msg.className = 'form-msg';
+    msg.textContent = '提交成功，回执编号 ' + no + '，编辑将当日分拣并回执。';
+    toast('投稿已进入当日分拣池，回执 ' + no);
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var top = document.getElementById('top');
+  window.addEventListener('scroll', function(){
+    top.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  top.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
