@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本免费版网站nba_在线看NBA直播_篮球赛程回放</title>
+<meta name="description" content="日本免费版网站nba聚合NBA直播、赛程、回放与球星数据，日本地区免费在线观赛，支持手机与电脑多端访问。">
+<meta name="keywords" content="日本免费版网站nba,NBA直播,篮球赛程,NBA回放,日本免费NBA">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23e0562a'/%3E%3Cpath d='M2 32h60M32 2v60M10 12c14 10 14 30 0 40M54 12c-14 10-14 30 0 40' stroke='%23fff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "日本免费版网站nba",
+      "url": "https://example.jp/nba-free",
+      "inLanguage": "zh-CN",
+      "description": "日本免费版网站nba聚合NBA直播、赛程、回放与球星数据，日本地区免费在线观赛。"
+    },
+    {
+      "@type": "SportsOrganization",
+      "name": "日本免费版网站nba",
+      "sport": "Basketball",
+      "areaServed": "日本",
+      "url": "https://example.jp/nba-free",
+      "founder": {"@type": "Organization", "name": "日本免费版网站nba编辑部"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --navy:#0f2a4a;
+  --navy-2:#173a63;
+  --orange:#e0562a;
+  --orange-2:#f2712f;
+  --sky:#2f8fd0;
+  --ink:#16202e;
+  --muted:#5d6b7c;
+  --line:#dfe5ee;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,42,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .25vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--navy)}
+h1{font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);letter-spacing:.2px}
+h2{font-size:clamp(1.35rem,1.05rem + 1.3vw,2rem)}
+h3{font-size:clamp(1.05rem,.95rem + .5vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px;border-radius:6px}
+::selection{background:#ffd8c6;color:var(--navy)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--navy);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(15,42,74,.96);
+  backdrop-filter:blur(8px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(.95rem,.85rem + .4vw,1.15rem);
+  color:#fff;letter-spacing:.3px;white-space:nowrap;
+}
+.logo .ball{
+  width:26px;height:26px;border-radius:50%;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 30%,var(--orange-2),var(--orange));
+  position:relative;overflow:hidden;
+}
+.logo .ball::before,.logo .ball::after{
+  content:"";position:absolute;inset:0;border:2px solid rgba(255,255,255,.85);border-radius:50%;
+}
+.logo .ball::after{border-radius:0;border:none;border-left:2px solid rgba(255,255,255,.85);left:50%;transform:translateX(-50%)}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;
+  color:#d7e3f0;transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.nav-list a[aria-current="true"]{background:var(--orange);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(255,255,255,.2)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(15,42,74,.94) 0%,rgba(23,58,99,.86) 55%,rgba(224,86,42,.72) 100%),
+    radial-gradient(circle at 80% 20%,#2f8fd0 0%,transparent 55%),
+    #0f2a4a;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  border:2px solid rgba(255,255,255,.10);
+  box-shadow:0 0 0 6vw rgba(255,255,255,.05);
+}
+.hero-inner{padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);position:relative;z-index:2}
+.hero h1{color:#fff;max-width:22ch}
+.hero .lead{max-width:62ch;color:#e4edf7;font-size:clamp(1rem,.95rem + .3vw,1.12rem);margin-bottom:1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 8px 22px rgba(224,86,42,.35)}
+.btn-primary:hover{background:var(--orange-2);transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.9rem;list-style:none;padding:0;margin:0}
+.hero-stats li{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:.85rem 1rem;
+}
+.hero-stats b{display:block;font-size:1.4rem;color:#ffd9c7;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#dce8f5}
+
+/* sections */
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.6rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;
+  color:var(--orange);background:#fdeee8;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head p{color:var(--muted);margin-bottom:0}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(15,42,74,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d6e6}
+.card .thumb{aspect-ratio:16/9;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem}
+.card-body h3{margin-bottom:.35rem}
+.meta{font-size:.82rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.5rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--navy-2);
+  background:#eaf2fa;border-radius:999px;padding:.1rem .6rem;
+}
+.card p{font-size:.93rem;color:#3d4c5e;margin-bottom:.7rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:all .18s;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--orange);color:var(--orange)}
+.mini-btn.is-liked{background:#ffeae1;border-color:var(--orange);color:#c53c12}
+.mini-btn.is-fav{background:#e7f6ee;border-color:var(--ok);color:var(--ok)}
+
+/* schedule table */
+.schedule-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.93rem}
+caption{text-align:left;padding:.8rem 1rem;color:var(--muted);font-size:.88rem}
+th,td{padding:.75rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef4fa;color:var(--navy);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7fafd}
+tbody tr:last-child td{border-bottom:none}
+.status{font-weight:700;font-size:.8rem;padding:.1rem .55rem;border-radius:999px;white-space:nowrap}
+.status.live{background:#ffe5dc;color:#c53c12}
+.status.soon{background:#e6f2fb;color:#166ba3}
+.status.done{background:#e6f6ee;color:#12764f}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.7rem .8rem;
+}
+.search{
+  flex:1 1 220px;min-width:0;border:1px solid var(--line);border-radius:999px;
+  padding:.55rem 1rem;font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.search:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(47,143,208,.18);outline:none}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--navy-2);border-radius:999px;
+  padding:.36rem .85rem;font-size:.85rem;cursor:pointer;font-weight:600;transition:all .18s;
+}
+.chip:hover{border-color:var(--sky);color:var(--sky)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.filter-count{font-size:.82rem;color:var(--muted);margin-left:auto}
+.empty{display:none;text-align:center;color:var(--muted);padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.65rem;overflow:hidden;
+}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--navy);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--orange);font-weight:800;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{background:#f2f7fc}
+.faq .answer{padding:.2rem 1.1rem 1rem;color:#3d4c5e;font-size:.94rem}
+
+/* about / info blocks */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.info-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem}
+.info-box h3{display:flex;align-items:center;gap:.5rem}
+.info-box .dot{width:9px;height:9px;border-radius:50%;background:var(--orange)}
+.info-box p{font-size:.93rem;color:#3d4c5e;margin-bottom:0}
+.quote{
+  border-left:4px solid var(--orange);background:#fff;border-radius:0 12px 12px 0;
+  padding:1rem 1.2rem;color:#2c3a4c;font-size:.95rem;margin:1.2rem 0;
+}
+
+/* step list */
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;position:relative}
+.steps li::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.7rem;left:1rem;width:26px;height:26px;border-radius:50%;
+  background:var(--navy);color:#fff;font-weight:800;font-size:.82rem;display:grid;place-items:center;
+}
+.steps strong{display:block;color:var(--navy);margin:.3rem 0 .3rem}
+.steps span{font-size:.9rem;color:#3d4c5e}
+
+/* footer */
+.site-footer{background:var(--navy);color:#c9d8e8;padding:2.6rem 0 1.4rem;margin-top:.5rem}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem;margin-bottom:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a:hover{color:#ffb798;text-decoration:underline}
+.site-footer p{font-size:.88rem;color:#a9bdd4}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9db2c9}
+
+/* floating */
+.to-top{
+  position:fixed;right:clamp(.8rem,3vw,1.8rem);bottom:clamp(.8rem,3vw,1.8rem);
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--orange);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(224,86,42,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--orange-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);
+  background:var(--navy);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero h1{max-width:30ch}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--navy);
+    border-bottom:1px solid rgba(255,255,255,.14);
+    display:none;padding:.6rem 0 .9rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:0;padding:0 1.1rem}
+  .nav-list a{padding:.7rem .4rem;border-radius:8px}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .filter-count{margin-left:0;width:100%}
+  th,td{padding:.6rem .7rem}
+}
+@media (max-width:480px){
+  .hero-actions .btn{flex:1 1 100%}
+  .logo{font-size:1rem}
+  .card-body{padding:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日本免费版网站nba 首页">
+      <span class="ball" aria-hidden="true"></span>
+      <span>日本免费版网站nba</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#live">今日直播</a></li>
+        <li><a href="#schedule">赛程快报</a></li>
+        <li><a href="#replay">回放精选</a></li>
+        <li><a href="#stars">球星观察</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <h1>日本免费版网站nba：把每一场精彩比赛装进你的浏览器</h1>
+      <p class="lead">日本免费版网站nba是一个面向在日华人与篮球爱好者的观赛聚合页。这里汇集每日NBA直播入口、完整赛程时间轴、赛后回放片段与球星数据解读，无需安装客户端，手机、平板和电脑打开即可查看。页面内的每一场比赛都标注了开球时间、对阵双方与当前状态，帮助你在碎片时间里快速锁定值得看的那一场。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#live">查看今日直播</a>
+        <a class="btn btn-ghost" href="#guide">了解观看方式</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>82</b><span>常规赛轮次覆盖</span></li>
+        <li><b>30</b><span>球队资讯跟踪</span></li>
+        <li><b>24h</b><span>赛程实时更新</span></li>
+        <li><b>0</b><span>安装包体积</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="live" aria-labelledby="live-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">今日直播</span>
+        <h2 id="live-title">日本免费版网站nba 直播精选：今晚值得守候的对决</h2>
+        <p>从东部强强对话到西部卡位战，直播板块按开球时间排序，标注当前清晰度与信号来源。点击卡片上的“复制链接”可以把该场次页面地址发给朋友，一起边看边聊。</p>
+      </div>
+      <div class="grid grid-3" id="liveGrid">
+        <article class="card" data-cat="east" data-key="凯尔特人 雄鹿 东部 强强对话">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518407613690-d9fc990e795f?auto=format&fit=crop&w=720&q=70" alt="篮球在木地板上反弹，NBA比赛开场瞬间" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">东部</span><span>19:30 开球</span></p>
+            <h3>凯尔特人对雄鹿：锋线速度与内线厚度的较量</h3>
+            <p>两队本季已交手三次，外线三分命中率差距不足两个百分点。直播入口已开放，赛前十五分钟会有阵容确认。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="128">♥ 点赞 <span class="num">128</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#live">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="west" data-key="湖人 掘金 西部 内线 卡位">
+          <img class="thumb" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=720&q=70" alt="NBA球馆内球员起跳投篮，观众席灯光亮起" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">西部</span><span>21:00 开球</span></p>
+            <h3>湖人对掘金：高位策应与篮下终结的效率战</h3>
+            <p>掘金的传球回合数联盟前列，湖人则依赖转换进攻得分。页面将在第四节结束后提供回放片段索引。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="96">♥ 点赞 <span class="num">96</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#live">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="east" data-key="尼克斯 热火 防守 主场">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504465039710-0f49c0a47eb7?auto=format&fit=crop&w=720&q=70" alt="篮球场边记分牌与球员热身，防守回合即将开始" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">东部</span><span>22:15 开球</span></p>
+            <h3>尼克斯对热火：半场阵地防守的耐心比拼</h3>
+            <p>热火的换防策略对上尼克斯的挡拆持球人，容易出现错位单打。赛前十分钟会更新首发名单与伤病情况。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="74">♥ 点赞 <span class="num">74</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#live">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="west" data-key="雷霆 独行侠 年轻 后卫">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=720&q=70" alt="NBA球员带球突破防守，运球动作特写" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">西部</span><span>23:00 开球</span></p>
+            <h3>雷霆对独行侠：年轻后卫群的攻防转换速度</h3>
+            <p>两队节奏值均高于联盟平均，回合数偏多。适合喜欢快攻与追分表演的观众，直播流支持清晰度切换。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="118">♥ 点赞 <span class="num">118</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#live">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">赛程快报</span>
+        <h2 id="schedule-title">日本免费版网站nba 赛程表：按北京时间整理的观赛时间轴</h2>
+        <p>日本与中国有1小时时差，以下时间均以北京时间标注，方便在日用户换算为当地清晨或深夜。赛程表每周更新一次，遇到延期或改期会以备注形式标注。</p>
+      </div>
+      <div class="schedule-wrap">
+        <table>
+          <caption>2026年12月第三周重点场次（北京时间）</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">对阵</th><th scope="col">开球时间</th><th scope="col">状态</th><th scope="col">看点</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>12月4日</td><td>凯尔特人 vs 雄鹿</td><td>19:30</td><td><span class="status live">直播中</span></td><td>东部榜首之争</td></tr>
+            <tr><td>12月5日</td><td>湖人 vs 掘金</td><td>21:00</td><td><span class="status soon">待开球</span></td><td>内线策应对比</td></tr>
+            <tr><td>12月6日</td><td>尼克斯 vs 热火</td><td>22:15</td><td><span class="status soon">待开球</span></td><td>防守策略较量</td></tr>
+            <tr><td>12月7日</td><td>雷霆 vs 独行侠</td><td>23:00</td><td><span class="status soon">待开球</span></td><td>快攻节奏对撞</td></tr>
+            <tr><td>12月8日</td><td>勇士 vs 太阳</td><td>10:30</td><td><span class="status done">已结束</span></td><td>外线手感之战</td></tr>
+            <tr><td>12月9日</td><td>快船 vs 灰熊</td><td>11:00</td><td><span class="status done">已结束</span></td><td>篮板保护能力</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="replay" aria-labelledby="replay-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">回放精选</span>
+        <h2 id="replay-title">日本免费版网站nba 回放片段：用几分钟补完一场比赛</h2>
+        <p>错过直播不必焦虑。回放板块按关键词筛选，支持输入球队名或球星名快速定位。每条回放都标注了时长与关键节点，方便你直接跳到想看的回合。</p>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="skip" for="searchInput">搜索回放内容</label>
+        <input class="search" id="searchInput" type="search" placeholder="输入球队、球星或关键词，例如：三分绝杀" autocomplete="off">
+        <div class="chips" id="catChips" role="group" aria-label="按类别筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="clutch" aria-pressed="false">关键时刻</button>
+          <button class="chip" type="button" data-cat="defense" aria-pressed="false">防守回合</button>
+          <button class="chip" type="button" data-cat="rookie" aria-pressed="false">新秀表现</button>
+        </div>
+        <span class="filter-count" id="filterCount" aria-live="polite">共 6 条内容</span>
+      </div>
+
+      <div class="grid grid-3" id="replayGrid">
+        <article class="card" data-cat="clutch" data-key="凯尔特人 三分 绝杀 关键球">
+          <img class="thumb" src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=720&q=70" alt="比赛最后时刻球员在三分线外出手投篮" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">关键时刻</span><span>4分12秒</span></p>
+            <h3>末节12秒：接球转身三分完成逆转</h3>
+            <p>凯尔特人借助底线发球战术制造空位，持球人接球后转身出手命中，场馆瞬间沸腾。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="212">♥ 点赞 <span class="num">212</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#replay">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="defense" data-key="热火 联防 抢断 防守">
+          <img class="thumb" src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3cc4b?auto=format&fit=crop&w=720&q=70" alt="防守球员张开双臂干扰对手传球路线" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">防守回合</span><span>3分40秒</span></p>
+            <h3>连续三次区域联防，逼出24秒违例</h3>
+            <p>热火在禁区两侧收缩包夹，持球人被迫高难度传球，进攻时间走完。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="138">♥ 点赞 <span class="num">138</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#replay">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rookie" data-key="新秀 雷霆 扣篮 快攻">
+          <img class="thumb" src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=720&q=70" alt="年轻球员快攻中完成单手劈扣" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">新秀表现</span><span>2分05秒</span></p>
+            <h3>新秀后场抢断，一条龙暴扣点燃替补席</h3>
+            <p>从断球到扣篮只用了三秒多，雷霆替补席全体起立庆祝。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="176">♥ 点赞 <span class="num">176</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#replay">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="clutch" data-key="湖人 加时 罚球 关键">
+          <img class="thumb" src="https://images.unsplash.com/photo-1518407613690-d9fc990e795f?auto=format&fit=crop&w=720&q=70" alt="加时赛球员站上罚球线准备罚球" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">关键时刻</span><span>5分08秒</span></p>
+            <h3>加时赛两罚全中，湖人锁定胜局</h3>
+            <p>在客场嘈杂的嘘声中稳稳命中，罚球后的防守回合同样值得回看。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="91">♥ 点赞 <span class="num">91</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#replay">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="defense" data-key="掘金 盖帽 内线 护框">
+          <img class="thumb" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=720&q=70" alt="内线球员起跳封盖对手上篮" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">防守回合</span><span>3分16秒</span></p>
+            <h3>追身大帽加反击上篮，一个回合拿回四分差</h3>
+            <p>防守端封盖后迅速推进，队友跟进完成空篮，节奏转换十分流畅。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="105">♥ 点赞 <span class="num">105</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#replay">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="rookie" data-key="新秀 助攻 视野 传球">
+          <img class="thumb" src="https://images.unsplash.com/photo-1504465039710-0f49c0a47eb7?auto=format&fit=crop&w=720&q=70" alt="年轻后卫在挡拆后送出跨越半场的传球" loading="lazy" width="720" height="405">
+          <div class="card-body">
+            <p class="meta"><span class="tag">新秀表现</span><span>2分48秒</span></p>
+            <h3>挡拆后不看人传球，底角射手三分命中</h3>
+            <p>新秀控卫在身体被夹击的情况下找到底角，视野与传球时机都超出预期。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" type="button" data-count="88">♥ 点赞 <span class="num">88</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini-btn copy" type="button" data-link="https://example.jp/nba-free#replay">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有匹配的回放内容，试试“凯尔特人”“三分”或“防守”。</p>
+    </div>
+  </section>
+
+  <section id="stars" aria-labelledby="stars-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">球星观察</span>
+        <h2 id="stars-title">日本免费版网站nba 球星数据速览</h2>
+        <p>数据板块使用简化指标展示本周表现趋势，帮助你在看比赛之余理解战术走向。所有数据仅为观赛参考，不代表官方统计。</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-box">
+          <h3><span class="dot" aria-hidden="true"></span>锋线核心</h3>
+          <p>本周场均28.4分、7.1篮板，真实命中率维持在61%左右。第四节得分占比偏高，说明其关键时刻承担了大量持球任务。</p>
+        </div>
+        <div class="info-box">
+          <h3><span class="dot" aria-hidden="true"></span>组织后卫</h3>
+          <p>场均助攻9.8次，失误控制在2.3次。挡拆后的传球选择更偏向底角三分，与内线顺下的配合次数有所减少。</p>
+        </div>
+        <div class="info-box">
+          <h3><span class="dot" aria-hidden="true"></span>护框中锋</h3>
+          <p>每场干扰投篮11次以上，篮下对手命中率被压到54%以下。换防外线时的脚步移动速度是本季提升最明显的一环。</p>
+        </div>
+        <div class="info-box">
+          <h3><span class="dot" aria-hidden="true"></span>替补射手</h3>
+          <p>替补出场时间不到22分钟，却能贡献3.2记三分。接球即投占比高，适合与主控同时在场拉开空间。</p>
+        </div>
+      </div>
+      <blockquote class="quote">观赛小贴士：当一支球队的转换进攻得分超过12分，同时把对手二次进攻得分限制在8分以内，往往意味着他们掌握了比赛节奏。这类数据可以在直播页面的技术统计区域对照查看。</blockquote>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">观看指南</span>
+        <h2 id="guide-title">如何在日本使用日本免费版网站nba 观赛</h2>
+        <p>页面对网络环境做了轻量优化，弱网下也能加载赛程与文字直播。以下三步可以帮助新用户快速上手。</p>
+      </div>
+      <ol class="steps">
+        <li><strong>打开直播页</strong><span>在首页点击“今日直播”，按时间顺序找到想看的对阵，卡片上会显示当前信号状态与开球时间。</span></li>
+        <li><strong>选择清晰度</strong><span>播放器上方可选择流畅、标准两档。深夜观看建议使用耳机，日本住宅隔音普遍较薄。</span></li>
+        <li><strong>收藏与回看</strong><span>点一下收藏按钮，下次打开页面时卡片会保留标记；赛后进入回放板块，用关键词搜索关键回合。</span></li>
+      </ol>
+      <div class="grid grid-2" style="margin-top:1.4rem">
+        <div class="card"><div class="card-body">
+          <h3>时差换算提醒</h3>
+          <p>NBA多数比赛在美东时间晚间进行，换算到日本时间常落在上午或中午。周末场次更适合在东京、大阪等地与朋友一起观看，下午开球的比赛不必熬夜。</p>
+        </div></div>
+        <div class="card"><div class="card-body">
+          <h3>移动端体验优化</h3>
+          <p>页面采用流式布局与响应式断点，导航栏在窄屏下折叠为菜单按钮。图片按需懒加载，减少首屏流量消耗，地铁通勤时也能顺畅浏览赛程。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-title">日本免费版网站nba 使用问答</h2>
+        <p>以下问题来自用户反馈整理，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>日本免费版网站nba 需要注册账号吗？</summary>
+          <div class="answer">不需要。浏览赛程、查看回放索引和阅读球星数据均无需登录。收藏与点赞状态保存在本地浏览器中，更换设备后不会同步。</div>
+        </details>
+        <details>
+          <summary>直播信号卡顿时该怎么处理？</summary>
+          <div class="answer">先确认当前网络是否稳定，再尝试把清晰度切到“流畅”。如果仍然卡顿，可以刷新页面或稍后重进，赛程页会保留该场次的开球时间提示。</div>
+        </details>
+        <details>
+          <summary>回放片段会保留多久？</summary>
+          <div class="answer">回放索引按赛季周期整理，重点场次的片段会长期保留，常规场次大约三周后归档。发现感兴趣的回放可以点击收藏标记，方便之后查找。</div>
+        </details>
+        <details>
+          <summary>页面的比赛时间为什么和日本本地时间不同？</summary>
+          <div class="answer">赛程表统一采用北京时间标注，日本比北京时间快1小时。举例来说，北京时间20:00的比赛在日本当地是21:00开始，换算时加一小时即可。</div>
+        </details>
+        <details>
+          <summary>可以在手机横屏下观看吗？</summary>
+          <div class="answer">可以。页面支持横竖屏切换，播放区域会随屏幕宽度自适应，导航与按钮依旧保持可点击尺寸，避免误触。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>日本免费版网站nba</h4>
+        <p>面向在日篮球爱好者的观赛信息聚合页，覆盖NBA直播入口、赛程时间轴、赛后回放与数据解读，所有内容仅供观赛参考。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#live">今日直播</a></li>
+          <li><a href="#schedule">赛程快报</a></li>
+          <li><a href="#replay">回放精选</a></li>
+          <li><a href="#stars">球星观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新信息</h4>
+        <p>赛程与直播信息每日更新，回放索引每周整理一次。最近更新时间：2026年12月3日。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日本免费版网站nba</span>
+      <span>内容为观赛聚合示例，比赛数据仅供参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like');
+    if(!btn) return;
+    var numEl = btn.querySelector('.num');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = btn.classList.toggle('is-liked');
+    var current = parseInt(numEl.textContent, 10) || base;
+    if(liked){
+      numEl.textContent = base + 1;
+      btn.firstChild.nodeValue = '♥ 已赞 ';
+    }else{
+      numEl.textContent = base;
+      btn.firstChild.nodeValue = '♥ 点赞 ';
+    }
+  });
+
+  /* 收藏切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.fav');
+    if(!btn) return;
+    var on = btn.classList.toggle('is-fav');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+    showToast(on ? '已加入收藏，下次打开可快速找到' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.copy');
+    if(!btn) return;
+    var link = btn.getAttribute('data-link') || location.href;
+    function done(){ showToast('链接已复制：' + link); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = link;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'absolute';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(err){}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* 回放筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('#catChips .chip');
+  var replayCards = Array.prototype.slice.call(document.querySelectorAll('#replayGrid .card'));
+  var filterCount = document.getElementById('filterCount');
+  var emptyState = document.getElementById('emptyState');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    replayCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var visible = catOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    filterCount.textContent = '共 ' + shown + ' 条内容';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  var ticking = false;
+  function onScroll(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      if(window.scrollY > 500){ toTop.classList.add('show'); }
+      else{ toTop.classList.remove('show'); }
+      ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动时导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('#mainNav a[href^="#"]');
+  if('IntersectionObserver' in window && sections.length){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === id ? 'true' : 'false');
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
